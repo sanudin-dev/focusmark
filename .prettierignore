@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+apps/web/.next/
+apps/web/out/
+apps/api/dist/
+apps/extension/dist/
+
+# Generated
+apps/api/src/generated/
+pnpm-lock.yaml
+
+# Cache
+.turbo/

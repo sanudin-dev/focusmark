@@ -1,0 +1,42 @@
+{
+  "name": "focusmark",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A personal productivity platform combining a daily focus tracker and a bookmark manager, accessible from the web and a Chrome extension.",
+  "author": "Sanudin sanudin.dev@gmail.com",
+  "keywords": [
+    "productivity",
+    "bookmarks",
+    "bookmark-manager",
+    "daily-focus",
+    "task-manager",
+    "chrome-extension",
+    "url-shortener",
+    "nestjs",
+    "nextjs",
+    "monorepo",
+    "turborepo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanudin-dev/focusmark.git"
+  },
+  "homepage": "https://github.com/sanudin-dev/focusmark#readme",
+  "bugs": {
+    "url": "https://github.com/sanudin-dev/focusmark/issues"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "type-check": "turbo run type-check",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "format": "turbo run format"
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "typescript": "^5.4.0"
+  }
+}

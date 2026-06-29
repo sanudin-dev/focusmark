@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+
+# Extension build output
+apps/extension/dist/
+
+# NestJS build output
+apps/api/dist/
+
+# Prisma generated client (regenerated on install)
+apps/api/node_modules/.prisma/
+
+# Turborepo cache
+.turbo/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
